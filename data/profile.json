@@ -83,6 +83,17 @@
 
   "projects": [
     {
+      "id": 6,
+      "title": "CuraPulse AI",
+      "subtitle": "Sovereign Clinical Intelligence & Medical RAG Platform",
+      "type": "AI + Full Stack",
+      "link": "https://curapulse-ai-medibot.streamlit.app/",
+      "github": "https://github.com/Aryan-123-app/curapulse-ai-medibot",
+      "image": "/assets/project-curapulse.jpeg",
+      "tech": ["Python", "LangChain", "Google Gemini 2.5 Flash", "ChromaDB", "Sentence Transformers", "Streamlit", "SQLite"],
+      "desc": "Engineered a privacy-focused medical RAG platform indexing 637 pages of clinical literature into 3,282 locally stored vector chunks using ChromaDB and MiniLM embeddings. Integrated Google Gemini 2.5 Flash with LangChain for history-aware conversational retrieval, strictly grounded medical responses, and deterministic page-level citations. Implemented emergency symptom detection and safety triage protocols, delivering an interactive Streamlit healthcare assistant with locally persisted vector search and auditable clinical references."
+    },
+    {
       "id": 1,
       "title": "GravitX",
       "subtitle": "Space Mission Risk Analyzer",
