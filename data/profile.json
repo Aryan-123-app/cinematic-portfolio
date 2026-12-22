@@ -5,18 +5,18 @@
     "full": "Aryan Patade"
   },
   "email": "aryanpatade8@gmail.com",
-  "tagline": "Building AI-driven systems, data platforms, and space-tech inspired applications.",
-  "description": "Computer Engineering student focused on AI, Data Engineering, and scalable software systems. Passionate about building intelligent applications, predictive analytics platforms, and space-tech inspired solutions using modern technologies.",
+  "tagline": "Building intelligent software. Engineering scalable solutions.",
+  "description": "Driven by curiosity and a passion for problem-solving, I explore the possibilities of technology through code. I love experimenting with new ideas, designing systems, and transforming complex challenges into meaningful digital experiences. Always learning, always building, and always looking for what's next.",
   "roles": {
-    "short": "AI & Data Engineer",
-    "detailed": "AI Engineer · Data Engineer · Backend Developer · System Designer"
+    "short": "Software Engineer",
+    "detailed": "Java Developer · AI Engineer · Full-Stack Developer · Systems Enthusiast"
   },
   "location": {
     "based": "Pune, India",
     "availability": "Worldwide"
   },
   "available": true,
-  "bio": "Computer Engineering student with strong foundations in Artificial Intelligence, Machine Learning, Data Engineering, and Backend Development. Experienced in building predictive analytics systems, AI-powered platforms, and scalable REST APIs using Python, FastAPI, and modern data tools. Skilled in data preprocessing, EDA, workflow automation, and developing end-to-end machine learning systems. Passionate about space-tech, autonomous systems, and building intelligent solutions inspired by real-world scientific challenges like Mars rover navigation and mission risk analysis.",
+  "bio": "Computer Engineering student (2027) with a strong foundation in Java, Python, Data Structures & Algorithms, Object-Oriented Programming, and Database Management. Experienced in building scalable backend systems, RESTful APIs, and AI-powered applications using Spring Boot, FastAPI, Node.js, and modern technologies. Hands-on experience with secure distributed systems, machine learning, database design, and end-to-end software development. Passionate about building reliable, intelligent software solutions, with interests in distributed computing, AI-assisted engineering, and space technology.",
   "stats": [
     { "value": "2+",  "label": "Years Practical Experience" },
     { "value": "5+", "label": "Major Projects" },
