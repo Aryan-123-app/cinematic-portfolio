@@ -1,13 +1,13 @@
 {
 "site": {
-"tagline": "AI Engineer • Full Stack Developer • Building the Future"
+"tagline": "Building intelligent software. Engineering scalable solutions."
 },
 "hero": {
 "taglineHighlight": "intelligent systems",
-"freelanceNote": "Open to impactful freelance projects & full-time roles in AI, Space Tech, and Scalable Systems.",
+"freelanceNote": "Open to opportunities where I can build impactful software, solve challenging problems, and contribute to innovative engineering teams.",
 "availableLabel": "Open to opportunities",
-"pills": ["AI Engineer", "Full Stack Developer", "Space Tech Enthusiast", "Scalable Systems"],
-"specialistStat": { "value": "AI + Systems", "label": "Focused Expertise" }
+"pills": ["Java Developer" , "AI Engineer" , "Full-Stack Developer" , "Systems Enthusiast"],
+"specialistStat": { "value": "AI + Engineering", "label": "Focused Expertise" }
 },
 "interstitial": {
 "availabilityLabel": "Current Status",
