@@ -82,6 +82,27 @@
   ],
 
   "projects": [
+
+    {
+      "id": 7,
+      "title": "MeshPay",
+      "subtitle": "Resilient Distributed Payment Network",
+      "type": "FinTech + Full Stack",
+      "link": "https://meshpay-upi-app.vercel.app/",
+      "github": "https://github.com/Aryan-123-app/meshpay-upi-app",
+      "image": "/assets/project-meshpay.jpeg",
+      "tech": [
+        "Java 17",
+        "Spring Boot 3.3.5",
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "PostgreSQL",
+        "RSA-2048",
+        "AES-256-GCM"
+      ],
+      "desc": "What happens when a payment needs to travel but the internet disappears? MeshPay explores this challenge through an offline-first payment network simulation. Engineered a multi-hop virtual device mesh that relays encrypted payment packets across nearby nodes and synchronizes transactions through bridge devices once connectivity returns. Integrated RSA-2048 and AES-256-GCM hybrid encryption, ciphertext-based idempotency, duplicate detection, and replay protection to safeguard transaction integrity. Built a full-stack dashboard that visualizes the entire journey—from packet creation and relay to backend validation and settlement—making complex distributed payment workflows tangible and observable."
+    },
     {
       "id": 6,
       "title": "CuraPulse AI",
@@ -136,17 +157,6 @@
       "image": "/assets/project-fitness.png",
       "tech": ["Power BI", "Excel", "DAX"],
       "desc": "Developed an interactive dashboard to analyze fitness business performance including KPIs like profitability, retention, and trainer efficiency using Power BI and DAX queries."
-    },
-    {
-      "id": 5,
-      "title": "Mumbai Housing Analytics",
-      "subtitle": "Data Science Project",
-      "type": "Machine Learning",
-      "link": "",
-      "github": "https://github.com/Aryan-123-app/Mini-Project---Mumbai-Housing-Management",
-      "image": "/assets/project-housing.jpeg",
-      "tech": ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
-      "desc": "Analyzed real estate data to identify pricing trends and market patterns using EDA, statistical modeling, and visualization techniques to generate predictive insights."
     }
   ],
   "publications": [
