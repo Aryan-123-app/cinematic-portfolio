@@ -90,7 +90,7 @@
       "type": "FinTech + Full Stack",
       "link": "https://meshpay-upi-app.vercel.app/",
       "github": "https://github.com/Aryan-123-app/meshpay-upi-app",
-      "image": "/assets/project-meshpay.jpeg",
+      "image": "/assets/project-meshpay.png",
       "tech": [
         "Java 17",
         "Spring Boot 3.3.5",
